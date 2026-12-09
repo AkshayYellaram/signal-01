@@ -1,5 +1,7 @@
 # SIGNAL_01
 
-A short cybersecurity puzzle that leads to Akshay V. Yellaram’s portfolio.
+Signal received.
 
-Start with the entry key on Akshay’s LinkedIn banner. Its decoded value points to this repository. The next lead is in the [handoff note](handoff.md).
+The banner brought you here. There is another transmission somewhere in this repository. Find it, work out what it says, then enter the result at the [access terminal](https://akshayyellaram.github.io/signal-01/).
+
+No special tools are needed. Follow the clues; the final page has the links and the message.
