@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#08110f">
+  <meta name="description" content="A small signal from Akshay V. Yellaram. Follow the clue to unlock the portfolio.">
+  <title>SIGNAL_01 // Access terminal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="shell">
+    <header class="topline"><a class="wordmark" href="#top" aria-label="Signal 01 home">SIGNAL<span>_01</span></a><span class="status"><i aria-hidden="true"></i> TRANSMISSION ACTIVE</span></header>
+
+    <section class="terminal" id="top" aria-labelledby="page-title">
+      <div class="terminal-bar"><span>INCOMING_TRANSMISSION / 01</span><span>SECURE? NO. INTERESTING? YES.</span></div>
+      <div class="terminal-body">
+        <p class="eyebrow">A SMALL EXERCISE IN CURIOSITY</p>
+        <h1 id="page-title">You found<br>the <em>signal.</em></h1>
+        <p class="intro">The repository gave you a word. Enter it to see what’s on the other side.</p>
+
+        <form id="unlock-form" class="input-row">
+          <label class="sr-only" for="answer">Enter the decoded word</label>
+          <span class="prompt" aria-hidden="true">&gt;_</span>
+          <input id="answer" name="answer" type="text" placeholder="enter the word" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-describedby="form-hint form-message">
+          <button type="submit">SUBMIT <span aria-hidden="true">↗</span></button>
+        </form>
+        <p id="form-hint" class="form-hint">One word. The cipher has already done the hard part.</p>
+        <p id="form-message" class="form-message" role="status" aria-live="polite"></p>
+
+        <section id="reveal" class="reveal" hidden aria-labelledby="reveal-title">
+          <div class="access"><span class="access-dot" aria-hidden="true">✓</span> ACCESS GRANTED</div>
+          <h2 id="reveal-title">You didn’t need access to the system.<br><em>You needed to understand the signal.</em></h2>
+          <p>Welcome to my corner of cybersecurity.</p>
+          <p class="signature">— Akshay V. Yellaram</p>
+          <nav class="links" aria-label="Portfolio links">
+            <a id="portfolio-link" href="#" target="_blank" rel="noopener noreferrer">EXPLORE MY WORK <span aria-hidden="true">↗</span></a>
+            <a id="github-link" href="#" target="_blank" rel="noopener noreferrer">GITHUB <span aria-hidden="true">↗</span></a>
+          </nav>
+        </section>
+      </div>
+      <footer class="terminal-foot"><span>SYS.ID: AVY-01</span><span>END OF TRANSMISSION <b>■</b></span></footer>
+    </section>
+
+    <footer class="page-foot"><span>THREE CLUES. A FEW MINUTES. THAT’S ALL.</span><span>BUILT WITH INTENT <span class="spark">✳</span></span></footer>
+  </main>
+</body>
+</html>
