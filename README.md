@@ -1,31 +1,29 @@
 # SIGNAL_01
 
-A small, three-stage portfolio puzzle. The banner points to this repository; the repository points to the unlock word; the page reveals the portfolio.
+A short, three-stage cybersecurity puzzle that leads to Akshay V. Yellaram’s portfolio.
 
 ## Puzzle path
 
-1. **Banner:** decode `U2lnbmFsXzAx` from Base64. It reads `Signal_01`, the repository name.
-2. **GitHub:** open `signal-01` and read the cipher below. The hint `ROT-3` means shift each letter three places backward in the alphabet. `EULGJH` becomes `BRIDGE`.
-3. **Reveal page:** enter `BRIDGE` at the published GitHub Pages URL to see the welcome and portfolio links.
+1. **Banner:** decode the Base64 string `U2lnbmFsXzAx`. It reads `Signal_01`, the name of this repository.
+2. **GitHub:** decode `EULGJH` using the hint `ROT-3` (shift each letter three places backward). The answer is `BRIDGE`.
+3. **Reveal page:** enter `BRIDGE` to unlock the portfolio message and links.
 
-```text
-EULGJH
-```
+The intended solve takes a few minutes: one Base64 decode, one Caesar shift, and one answer entry. No hidden files, commit archaeology, or external services are required.
 
-The intended solve is a few minutes: one Base64 decode, one Caesar shift, one answer entry. No hidden files, commit archaeology, or external services are required.
+## Live links
 
-## Publish with GitHub Pages
+- [Open the SIGNAL_01 reveal page](https://akshayyellaram.github.io/signal-01/)
+- [Akshay’s portfolio](https://akshayyellaram.github.io/portfolio-akshu/)
+- [Akshay on GitHub](https://github.com/AkshayYellaram)
 
-1. Create a public GitHub repository named `signal-01` and add these files at its root.
-2. In **Settings → Pages**, select **Deploy from a branch**, choose `main` and `/ (root)`, and save.
-3. Update `PORTFOLIO_URL` in `script.js` to the portfolio URL before publishing. Update the GitHub URL too if the repository is under a different account.
-4. Add `index.html`, `styles.css`, and `script.js` as the LinkedIn banner link destination or link the banner to the repository.
+## GitHub Pages
 
-GitHub Pages is static hosting, so this is a playful client-side gate, not access control. The unlock word is visible in the JavaScript source. Do not put private content or credentials behind it.
+This repository is configured to publish from `main` at the root using GitHub Pages. After a new commit, allow the Pages deployment to finish before checking the live site.
+
+GitHub Pages is static hosting, so this is a playful client-side gate rather than access control. The answer is visible in the JavaScript source. Do not put private content or credentials behind it.
 
 ## Files
 
 - `index.html` — terminal-style clue and reveal
 - `styles.css` — responsive visual design
-- `script.js` — answer check and reveal links
-
+- `script.js` — answer check and portfolio links
